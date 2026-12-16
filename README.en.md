@@ -295,7 +295,7 @@ of your MCP client (step 5). The client passes them on when it starts the server
 |---|---|---|---|
 | `EBOEKHOUDEN_API_TOKEN` | yes | | Your API token |
 | `EBOEKHOUDEN_ALLOW_WRITES` | no | `false` | `true` = turn on the write tools |
-| `EBOEKHOUDEN_SOURCE` | no | `KavanoMcp` | Name of your integration (visible to e-Boekhouden support) |
+| `EBOEKHOUDEN_SOURCE` | no | `eboekhouden-mcp` | Name of your integration (visible to e-Boekhouden support) |
 | `EBOEKHOUDEN_BASE_URL` | no | `https://api.e-boekhouden.nl` | For testing only |
 
 Per variable:
@@ -343,6 +343,8 @@ On Windows use `-o C:\tools\eboekhouden-mcp`. Quit the client first, otherwise t
 Do the same after changing the code yourself.
 
 ## How it works
+
+New to MCP, or want to follow the code step by step? Read [How an MCP server works, and how this one works](mcp-explained.md).
 
 - **Auth**: `POST /v1/session` with `{ accessToken, source }` returns a short-lived session token. It is sent as a
   bare `Authorization` header (without `Bearer`). The token is cached until just before `expiresIn`; on a `401`

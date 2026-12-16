@@ -287,7 +287,7 @@ van je MCP-client zet (stap 5). De client geeft ze door als hij de server start.
 |---|---|---|---|
 | `EBOEKHOUDEN_API_TOKEN` | ja | | Je API-token |
 | `EBOEKHOUDEN_ALLOW_WRITES` | nee | `false` | `true` = schrijftools aanzetten |
-| `EBOEKHOUDEN_SOURCE` | nee | `KavanoMcp` | Naam van je koppeling (zichtbaar voor e-Boekhouden support) |
+| `EBOEKHOUDEN_SOURCE` | nee | `eboekhouden-mcp` | Naam van je koppeling (zichtbaar voor e-Boekhouden support) |
 | `EBOEKHOUDEN_BASE_URL` | nee | `https://api.e-boekhouden.nl` | Alleen voor testen |
 
 Toelichting per variabele:
@@ -335,6 +335,8 @@ Op Windows gebruik je `-o C:\tools\eboekhouden-mcp`. Sluit de client eerst af, a
 Hetzelfde doe je na een eigen wijziging in de code.
 
 ## Hoe het werkt
+
+Nieuw met MCP, of wil je de code stap voor stap volgen? Lees [Hoe een MCP-server werkt, en hoe deze werkt](mcp-explained.nl.md).
 
 - **Auth**: `POST /v1/session` met `{ accessToken, source }` geeft een kortlevend sessietoken. Dat gaat als kale
   `Authorization`-header mee (zonder `Bearer`). Het token wordt gecachet tot vlak voor `expiresIn`; bij een `401`

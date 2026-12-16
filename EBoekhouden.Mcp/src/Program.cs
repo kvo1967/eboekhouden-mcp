@@ -4,7 +4,7 @@ using EBoekhouden.Mcp.Tools;
 
 // Configuration via environment variables (set them in your MCP client config).
 var apiToken = Environment.GetEnvironmentVariable("EBOEKHOUDEN_API_TOKEN");
-var source = Environment.GetEnvironmentVariable("EBOEKHOUDEN_SOURCE") ?? "KavanoMcp";
+var source = Environment.GetEnvironmentVariable("EBOEKHOUDEN_SOURCE") ?? "eboekhouden-mcp";
 var baseUrl = new Uri(Environment.GetEnvironmentVariable("EBOEKHOUDEN_BASE_URL") ?? "https://api.e-boekhouden.nl");
 var allowWrites = string.Equals(Environment.GetEnvironmentVariable("EBOEKHOUDEN_ALLOW_WRITES"), "true",
     StringComparison.OrdinalIgnoreCase);

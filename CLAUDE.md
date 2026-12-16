@@ -41,7 +41,7 @@ WSLENV=EBOEKHOUDEN_API_TOKEN:EBOEKHOUDEN_BASE_URL:EBOEKHOUDEN_ALLOW_WRITES:NO_PR
 |---|---|---|
 | `EBOEKHOUDEN_API_TOKEN` | required | Long-lived API token; process exits with code 1 if missing |
 | `EBOEKHOUDEN_ALLOW_WRITES` | `false` | `true` registers the write tools |
-| `EBOEKHOUDEN_SOURCE` | `KavanoMcp` | Integration name sent when starting a session |
+| `EBOEKHOUDEN_SOURCE` | `eboekhouden-mcp` | Integration name sent when starting a session |
 | `EBOEKHOUDEN_BASE_URL` | `https://api.e-boekhouden.nl` | Override for testing |
 
 ## Architecture
