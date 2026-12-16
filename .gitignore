@@ -1,0 +1,7 @@
+.vs/
+bin/
+obj/
+*.user
+
+# Stray publish output
+EBoekhouden.Mcp/src/Tools/eboekhouden-mcp/

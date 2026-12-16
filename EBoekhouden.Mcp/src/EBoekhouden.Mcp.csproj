@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <AssemblyName>eboekhouden-mcp</AssemblyName>
+    <RootNamespace>EBoekhouden.Mcp</RootNamespace>
+    <Version>0.3.0</Version>
+    <!-- Also run on a machine that only has a newer .NET runtime (9, 10, ...). -->
+    <RollForward>Major</RollForward>
+  </PropertyGroup>
+
+</Project>
