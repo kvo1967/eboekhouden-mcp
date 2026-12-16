@@ -73,5 +73,5 @@ WSLENV=EBOEKHOUDEN_API_TOKEN:EBOEKHOUDEN_BASE_URL:EBOEKHOUDEN_ALLOW_WRITES:NO_PR
 
 - Add a `yield return new McpTool(...)` in `ReadTools`, `ReportTools` or `WriteTools`. Write tools must pass `ReadOnly: false`, include `DryRunParam`, and send via `SendAsync` with a field whitelist.
 - The e2e test asserts exact tool counts (16 read-only, 24 with writes) and exact query strings; update `tests/e2e_test.py` (and add a mock route in `Mock._handle` if the tool hits a new endpoint).
-- Update the tool tables in `README.md` (in the repo root, one level above `EBoekhouden.Mcp/`).
+- Update the tool tables in `README.md` and its English translation `README.en.md` (both in the repo root, one level above `EBoekhouden.Mcp/`). Keep the two READMEs in sync.
 - The server version appears in three places: `<Version>` in the csproj, the `McpServer` constructor call in `Program.cs`, and the User-Agent in `EBoekhoudenClient`.

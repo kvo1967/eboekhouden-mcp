@@ -1,5 +1,7 @@
 # e-Boekhouden MCP server
 
+*English version: [README.en.md](README.en.md)*
+
 MCP server (stdio) voor de [e-Boekhouden REST API v1](https://api.e-boekhouden.nl/scalar/), in C# / .NET 8.
 Geen externe NuGet-packages: alleen de .NET BCL (`HttpClient`, `System.Text.Json`) en een kleine eigen MCP-laag.
 
