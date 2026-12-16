@@ -374,7 +374,8 @@ die je via `McpServerTool.Create(...)` of `[McpServerTool]`-methodes kunt regist
 
 ## Niet (nog) ondersteund
 
-Leden (`/v1/member`), artikel-/kostenplaats-/grootboekbeheer (aanmaken/wijzigen/verwijderen) en het mailen van facturen.
+Leden (`/v1/member`), het verwijderen van artikelen, kostenplaatsen en grootboekrekeningen, het aanmaken of wijzigen
+van artikelen, en het mailen van facturen.
 De API-client kan dit wel; het is een kwestie van een tool toevoegen.
 
 ## Licentie
