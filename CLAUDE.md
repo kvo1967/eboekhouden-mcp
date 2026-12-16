@@ -18,7 +18,7 @@ Run from `EBoekhouden.Mcp/`. There is no solution file, linter config or unit te
 ```bash
 dotnet build src -c Release                                         # build
 python3 tests/e2e_test.py src/bin/Release/net8.0/eboekhouden-mcp.dll  # end-to-end test (needs the Release build)
-dotnet publish src -c Release -o ~/tools/eboekhouden-mcp            # install location used in the README
+dotnet publish src -c Release -o ~/tools/eboekhouden-mcp            # install location used in the README (repo root)
 ```
 
 The e2e test is a single Python script (stdlib only) that starts a mock e-Boekhouden HTTP API on a random port, runs the server as a subprocess over stdio with `EBOEKHOUDEN_BASE_URL` pointed at the mock, and prints `PASS`/`FAIL` per check. There is no way to run a single check; it is one `main()`. It also accepts a native executable path instead of a `.dll`.
@@ -73,5 +73,5 @@ WSLENV=EBOEKHOUDEN_API_TOKEN:EBOEKHOUDEN_BASE_URL:EBOEKHOUDEN_ALLOW_WRITES:NO_PR
 
 - Add a `yield return new McpTool(...)` in `ReadTools`, `ReportTools` or `WriteTools`. Write tools must pass `ReadOnly: false`, include `DryRunParam`, and send via `SendAsync` with a field whitelist.
 - The e2e test asserts exact tool counts (16 read-only, 24 with writes) and exact query strings; update `tests/e2e_test.py` (and add a mock route in `Mock._handle` if the tool hits a new endpoint).
-- Update the tool tables in `README.md`.
+- Update the tool tables in `README.md` (in the repo root, one level above `EBoekhouden.Mcp/`).
 - The server version appears in three places: `<Version>` in the csproj, the `McpServer` constructor call in `Program.cs`, and the User-Agent in `EBoekhoudenClient`.
